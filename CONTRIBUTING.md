@@ -36,7 +36,7 @@
 
 ```bash
 # 正确示例
-git commit -m "feat(nginx): 支持自动生成 301 跳转规则"
+git commit -m "feat(merge): 完善标签合并维护入口"
 git commit -m "fix(csv): 处理超长 slug 截断问题"
 git commit -m "docs(readme): 添加 Step 4 英文标签修复说明"
 ```
@@ -160,7 +160,7 @@ git push origin v1.0.0
 ✨ 新功能
 
 - 添加百度翻译 API 支持
-- 支持自动生成 Nginx 301 跳转规则
+- 维护共享标签合并入口
 
 🐛 Bug 修复
 
